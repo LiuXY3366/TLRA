@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.20
+easydict
+tqdm
+scikit-learn
+transformers
+pynvml
